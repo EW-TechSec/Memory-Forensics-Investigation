@@ -1,0 +1,5 @@
+PID   Process         Region                           Protection              Notes      First 16 bytes
+3724  spoolsv.exe     0x4afbf20000-0x4afbf51fff  PAGE_EXECUTE_READWRITE  N/A        fc 48 89 ce 48 81 ec 00 20 00 00 48 83 e4 f0 e8
+3724  spoolsv.exe     0x4afc1f0000-0x4afc25afff  PAGE_EXECUTE_READWRITE  MZ header  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00
+3724  spoolsv.exe     0x4afc070000-0x4afc0a8fff  PAGE_EXECUTE_READWRITE  MZ header  4d 5a 41 52 55 48 89 e5 48 83 ec 20 48 83 e4 f0
+3724  spoolsv.exe     0x4afc260000-0x4afc283fff  PAGE_EXECUTE_READWRITE  MZ header  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00

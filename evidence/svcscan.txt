@@ -1,0 +1,3 @@
+Host,TreeDepth,Offset,Order,PID,Start,State,Type,Name,Display,Binary,Binary (Registry),Dll
+citadeldc01,0,0x895057b528,410,N/A,SERVICE_AUTO_START,SERVICE_STOPPED,SERVICE_WIN32_OWN_PROCESS,coreupdater,coreupdater,N/A,C:\\Windows\\System32\\coreupdater.exe,-
+DESKTOP-SDN1RPT,0,0x146a505c050,662,N/A,SERVICE_AUTO_START,SERVICE_STOPPED,SERVICE_WIN32_OWN_PROCESS,coreupdater,coreupdater,N/A,-,-

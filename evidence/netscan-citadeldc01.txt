@@ -1,0 +1,4 @@
+Proto  Local                  Foreign                State        PID   Owner
+TCPv4  0.0.0.0:62475          0.0.0.0:0              LISTENING    3724  spoolsv.exe
+TCPv4  10.42.85.10:62613      203.78.103.109:443     ESTABLISHED  3644  coreupdater.ex
+TCPv6  :::62475               :::0                   LISTENING    3724  spoolsv.exe

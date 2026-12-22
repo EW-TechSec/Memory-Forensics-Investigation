@@ -1,0 +1,14 @@
+PID,Process,SID,Name
+8324,coreupdater.ex,S-1-5-21-2232410529-1445159330-2725690660-500,Administrator
+8324,coreupdater.ex,S-1-5-14,Remote Interactive Logon
+8324,coreupdater.ex,S-1-5-21-2232410529-1445159330-2725690660-512,Domain Admins
+8324,coreupdater.ex,S-1-5-21-2232410529-1445159330-2725690660-519,Enterprise Admins
+8324,coreupdater.ex,S-1-16-12288,High Mandatory Level
+508,powershell.exe,S-1-5-21-2232410529-1445159330-2725690660-1106,-
+508,powershell.exe,S-1-2-1,Console Logon (Users who are logged onto the physical console)
+508,powershell.exe,S-1-5-21-2232410529-1445159330-2725690660-512,Domain Admins
+508,powershell.exe,S-1-16-8192,Medium Mandatory Level
+3316,powershell.exe,S-1-5-21-2232410529-1445159330-2725690660-1106,-
+3316,powershell.exe,S-1-2-1,Console Logon (Users who are logged onto the physical console)
+3316,powershell.exe,S-1-5-21-2232410529-1445159330-2725690660-512,Domain Admins
+3316,powershell.exe,S-1-16-8192,Medium Mandatory Level

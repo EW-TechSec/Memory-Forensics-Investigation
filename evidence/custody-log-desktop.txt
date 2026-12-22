@@ -1,0 +1,21 @@
+Image:          <evidence>/DESKTOP-SDN1RPT.mem
+Size (bytes):   2147483648
+Started (UTC):  2026-12-22T13:41:52Z
+Analyst host:   Linux 6.6.87.2-microsoft-standard-WSL2 x86_64
+Volatility:     Volatility 3 Framework 2.28.2
+SHA-256 (before): ac6ee0e8c273103b94d776f54192d2c6acf8303aabbd6a199254030c69f667c3
+[2026-12-22T13:42:07Z] windows.info
+[2026-12-22T13:43:12Z] windows.pslist
+[2026-12-22T13:43:13Z] windows.psscan
+[2026-12-22T13:43:53Z] windows.pstree
+[2026-12-22T13:43:54Z] windows.cmdline
+[2026-12-22T13:43:55Z] windows.netscan
+[2026-12-22T13:44:45Z] windows.malfind
+[2026-12-22T13:46:16Z] windows.dlllist
+[2026-12-22T13:46:18Z] windows.svcscan
+[2026-12-22T13:47:52Z] windows.getsids
+[2026-12-22T13:47:54Z] windows.filescan
+[2026-12-22T13:49:23Z] windows.registry.hivelist
+[2026-12-22T13:49:24Z] windows.registry.userassist
+SHA-256 (after):  ac6ee0e8c273103b94d776f54192d2c6acf8303aabbd6a199254030c69f667c3
+Finished (UTC): 2026-12-22T13:49:31Z

@@ -1,0 +1,21 @@
+Image:          <evidence>/citadeldc01.mem
+Size (bytes):   2147483648
+Started (UTC):  2026-12-22T13:41:52Z
+Analyst host:   Linux 6.6.87.2-microsoft-standard-WSL2 x86_64
+Volatility:     Volatility 3 Framework 2.28.2
+SHA-256 (before): 8079a7459b1739caf7d4fbf6dde5eb0ae7a9d24dbde657debf4d5202c8dc6b62
+[2026-12-22T13:41:57Z] windows.info
+[2026-12-22T13:42:28Z] windows.pslist
+[2026-12-22T13:42:29Z] windows.psscan
+[2026-12-22T13:42:53Z] windows.pstree
+[2026-12-22T13:42:54Z] windows.cmdline
+[2026-12-22T13:42:56Z] windows.netscan
+[2026-12-22T13:43:44Z] windows.malfind
+[2026-12-22T13:44:01Z] windows.dlllist
+[2026-12-22T13:44:04Z] windows.svcscan
+[2026-12-22T13:44:15Z] windows.getsids
+[2026-12-22T13:44:17Z] windows.filescan
+[2026-12-22T13:45:35Z] windows.registry.hivelist
+[2026-12-22T13:45:36Z] windows.registry.userassist
+SHA-256 (after):  8079a7459b1739caf7d4fbf6dde5eb0ae7a9d24dbde657debf4d5202c8dc6b62
+Finished (UTC): 2026-12-22T13:45:50Z

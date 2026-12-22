@@ -1,0 +1,8 @@
+PID   PPID  Session Name             Created (UTC)        Exited (UTC)
+460   404   0       lsass.exe        2020-09-19 01:22:40  N/A
+404   316   0       wininit.exe      2020-09-19 01:22:40  N/A
+452   404   0       services.exe     2020-09-19 01:22:40  N/A
+3724  452   0       spoolsv.exe      2020-09-19 03:29:40  N/A
+3644  2244  2       coreupdater.ex   2020-09-19 03:56:37  2020-09-19 03:56:52
+3472  3960  1       explorer.exe     2020-09-19 04:36:03  N/A
+2840  3472  1       FTK Imager.exe   2020-09-19 04:37:04  N/A

@@ -1,0 +1,15 @@
+# Memory images are large and may hold sensitive data: never commit them.
+*.raw
+*.mem
+*.vmem
+*.vmss
+*.vmsn
+*.dmp
+*.lime
+*.img
+*.E01
+*.zip
+*.7z
+
+# Raw plugin output stays local; copy only the excerpts the README cites into evidence/.
+output/

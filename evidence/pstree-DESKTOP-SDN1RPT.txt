@@ -1,0 +1,15 @@
+PID   PPID  Session Name             Created (UTC)        Exited (UTC)
+656   500   0       lsass.exe        2020-09-19 01:24:08  N/A
+500   416   0       wininit.exe      2020-09-19 01:24:08  N/A
+616   500   0       services.exe     2020-09-19 01:24:08  N/A
+2188  616   0       spoolsv.exe      2020-09-19 01:24:09  N/A
+4592  764   1       MicrosoftEdge.   2020-09-19 03:16:05  2020-09-19 03:17:00
+6456  4084  2       winlogon.exe     2020-09-19 03:17:00  N/A
+860   764   3       MicrosoftEdge.   2020-09-19 03:36:40  2020-09-19 03:44:52
+8324  4008  3       coreupdater.ex   2020-09-19 03:40:49  2020-09-19 03:43:10
+5896  5204  2       explorer.exe     2020-09-19 05:08:16  N/A
+4948  764   2       MicrosoftEdge.   2020-09-19 05:08:21  N/A
+508   1380  2       powershell.exe   2020-09-19 05:08:37  2020-09-19 05:08:43
+728   3316  2       conhost.exe      2020-09-19 05:08:43  N/A
+3316  508   2       powershell.exe   2020-09-19 05:08:43  N/A
+6544  5896  2       FTK Imager.exe   2020-09-19 05:09:56  N/A

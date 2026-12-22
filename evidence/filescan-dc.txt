@@ -1,0 +1,7 @@
+Offset,Path (raw, as recovered)
+0x130ddf20,\\Windows\\System32\\coreupdater.exereupdater.exe.2424urv.partial
+0x2082ff20,\\Windows\\System32\\coreupdater.exereupdater.exe
+0x20fb9a40,\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Recent\\Secret.lnk
+0x52317f20,\\Windows\\System32\\coreupdater.exereupdater.exe.2424urv.partial
+0x5faa4f20,\\Windows\\System32\\coreupdater.exereupdater.exe
+0x60234a40,\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Recent\\Secret.lnk

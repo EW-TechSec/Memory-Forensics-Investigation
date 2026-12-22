@@ -1,0 +1,6 @@
+Proto  Local                  Foreign                State        PID   Owner
+TCPv4  0.0.0.0:49669          0.0.0.0:0              LISTENING    2188  spoolsv.exe
+TCPv6  :::49669               :::0                   LISTENING    2188  spoolsv.exe
+TCPv4  10.42.85.115:50957     10.42.85.10:445        ESTABLISHED  -     -
+TCPv4  10.42.85.115:50875     203.78.103.109:443     ESTABLISHED  -     -
+TCPv4  10.42.85.115:50972     203.78.103.109:443     ESTABLISHED  -     -

@@ -1,0 +1,6 @@
+2020-09-19 03:27:49.000000 UTC,Type,16
+2020-09-19 03:27:49.000000 UTC,Start,2
+2020-09-19 03:27:49.000000 UTC,ErrorControl,1
+2020-09-19 03:27:49.000000 UTC,ImagePath,C:\\Windows\\System32\\coreupdater.exe
+2020-09-19 03:27:49.000000 UTC,ObjectName,LocalSystem
+2020-09-19 03:27:49.000000 UTC,DelayedAutostart,1

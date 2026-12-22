@@ -1,0 +1,7 @@
+PID   Process         Region                           Protection              Notes      First 16 bytes
+2188  spoolsv.exe     0x1840000-0x1863fff  PAGE_EXECUTE_READWRITE  MZ header  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00
+3316  powershell.exe  0x7df4f5a80000-0x7df4f5a8ffff  PAGE_EXECUTE_READWRITE  N/A        __ __ __ __ __ __ __ __ __ __ __ __ __ __ __ __
+3316  powershell.exe  0x10c6c000000-0x10c6c06afff  PAGE_EXECUTE_READWRITE  N/A        __ __ __ __ __ __ __ __ __ __ __ __ __ __ __ __
+3316  powershell.exe  0x10c6bfc0000-0x10c6bff8fff  PAGE_EXECUTE_READWRITE  N/A        __ __ __ __ __ __ __ __ __ __ __ __ __ __ __ __
+3316  powershell.exe  0x10c6c070000-0x10c6c093fff  PAGE_EXECUTE_READWRITE  MZ header  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00
+3316  powershell.exe  0x7df4f5a90000-0x7df4f5b2ffff  PAGE_EXECUTE_READWRITE  N/A        __ __ __ __ __ __ __ __ __ __ __ __ __ __ __ __
